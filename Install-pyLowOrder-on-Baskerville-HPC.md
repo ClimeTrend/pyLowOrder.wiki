@@ -4,7 +4,7 @@ Follow these steps:
 
 1. Log in to Baskerville
 1. Navigate `to /bask/projects/v/vjgo8416-climate/users/<your-username>`
-1. Clone the `baskerville` branch of our `pyLowOrder` fork: `git clone --branch baskerville git@github.com:ClimeTrend/pyLowOrder.git` (if you are connecting to GitHub via SSH) or `git clone --branch baskerville https://github.com/ClimeTrend/pyLowOrder.git` (if you are connecting via HTTP)
+1. Clone the `baskerville` branch of our `pyLowOrder` fork: `git clone --branch baskerville git@github.com:ClimeTrend/pyLowOrder.git` (if you are connecting to GitHub via SSH) or `git clone --branch baskerville https://github.com/ClimeTrend/pyLowOrder.git` (if you are connecting via HTTPS)
 1. Start an interactive job to run the installation in a compute node. For instance, you can run: `srun --account vjgo8416-climate --qos turing --time 3:0:0 --export=USER,HOME,PATH,TERM --ntasks=18 --nodes=1-1 --pty /bin/bash`, which will start a 3 hour interactive job using 18 CPUs in a single node.
 1. You can verify you are on a compute node by running `hostname`. The output should be a node name that does not contain `login`.
 1. Run `module purge`, followed by `module load baskerville`
