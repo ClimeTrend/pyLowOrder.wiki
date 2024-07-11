@@ -22,7 +22,7 @@ Follow these steps:
 
 And once installed...
 
-1. 1. Log in to Baskerville
+1. Log in to Baskerville
 1. Navigate to `/bask/projects/v/vjgo8416-climate/users/<your-username>/pyLowOrder` Replace with your username
 1. Start an interactive job to run the installation in a compute node. For instance, you can run: `srun --account vjgo8416-climate --qos turing --time 3:0:0 --export=USER,HOME,PATH,TERM --ntasks=18 --nodes=1-1 --pty /bin/bash`, which will start a 3 hour interactive job using 18 CPUs in a single node.
 1. `source load_modules.sh`
