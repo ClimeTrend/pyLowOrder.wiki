@@ -1,5 +1,9 @@
 These are instructions to install `pyLowOrder` on the Baskerville HPC.
 
+These instructions should result in downloading and installing MKL from Intel, which is important for the best performance and not installed on Baskerville already.  The 'offline' version of the installer is needed for Baskerville (in `options.cfg`).
+
+The  installation is quite large - make sure you are installing it within the project space (`/bask/projects/v/vjgo8416-climate/users/<your-username>/`), rather than your home directory.
+
 Follow these steps:
 
 1. Log in to Baskerville
@@ -9,11 +13,10 @@ Follow these steps:
 1. You can verify you are on a compute node by running `hostname`. The output should be a node name that does not contain `login`.
 1. Run `module purge`, followed by `module load baskerville`
 1. `cd pyLowOrder`
-1. `source load_modules.sh`
-1. `make nfft` (This will do a local install of NFFT, which is not available as a module in Baskerville)
+1. `module load Python OpenMPI` (TODO update `load_modules.sh`)
 1. Create a Python virtual environment: `python -m venv --system-site-packages .venv`, and activate it: `source .venv/bin/activate`
 1. Run `which pip` to verify you are in the virtual environment
-1. Run `make requirements` to install the Python libraries
+1. Run `make deps requirements` to install the bundled dependencies (may take some time) and Python requirements
 1. Run `make python` to compile
 1. Run `make install` to install the tool
 1. Finally, run `CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py` to install `h5py` with parallel support
@@ -28,6 +31,8 @@ And once installed...
 1. `source load_modules.sh`
 1. Activate the python environment: `source .venv/bin/activate`
 1. Test the installation by running `mpiexec -n 2 python Examples/example_SVD.py`
+
+
 
 
 
