@@ -13,7 +13,7 @@ Follow these steps:
 1. You can verify you are on a compute node by running `hostname`. The output should be a node name that does not contain `login`.
 1. Run `module purge`, followed by `module load baskerville`
 1. `cd pyLowOrder`
-1. `module load Python OpenMPI` (TODO update `load_modules.sh`)
+1. `source load_modules.sh`
 1. Create a Python virtual environment: `python -m venv --system-site-packages .venv`, and activate it: `source .venv/bin/activate`
 1. Run `which pip` to verify you are in the virtual environment
 1. Word of advice: before running `make deps` below, make sure you have accessed the project folder via `cd /bask/projects/v/vjgo8416-climate` and NOT via the symlink in your home directory (otherwise, it will try to install stuff in your home directory)
