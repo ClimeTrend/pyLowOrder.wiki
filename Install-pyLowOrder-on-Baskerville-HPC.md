@@ -16,6 +16,7 @@ Follow these steps:
 1. `source load_modules.sh`
 1. Create a Python virtual environment: `python -m venv --system-site-packages .venv`, and activate it: `source .venv/bin/activate`
 1. Run `which pip` to verify you are in the virtual environment
+1. Update pip with `pip install --upgrade pip`
 1. Word of advice: before running `make deps` below, make sure you have accessed the project folder via `cd /bask/projects/v/vjgo8416-climate` and NOT via the symlink in your home directory (otherwise, it will try to install stuff in your home directory)
 1. Run `make deps requirements` to install the bundled dependencies (may take some time) and Python requirements
 1. Run `make python` to compile
