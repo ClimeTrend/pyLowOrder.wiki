@@ -21,6 +21,7 @@ Follow these steps:
 1. Run `make deps requirements` to install the bundled dependencies (may take some time) and Python requirements
 1. Run `make python` to compile
 1. Run `make install` to install the tool
+1. Run `pip uninstall h5py`
 1. Finally, run `CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py` to install `h5py` with parallel support
 1. Test the installation by running `mpiexec -n 2 python Examples/example_SVD.py`
 
