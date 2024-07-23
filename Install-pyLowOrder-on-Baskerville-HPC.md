@@ -19,7 +19,7 @@ Follow these steps:
 1. Update pip with `pip install --upgrade pip`
 1. Word of advice: before running `make deps` below, make sure you have accessed the project folder via `cd /bask/projects/v/vjgo8416-climate` and NOT via the symlink in your home directory (otherwise, it will try to install stuff in your home directory)
 1. Run `make deps requirements` to install the bundled dependencies (may take some time) and Python requirements
-1. Run `make python` to compile (`make cleanall` to uncompile)
+1. Run `make python` to compile (`make cleanall` to uncompile - currently need uncompiled version to run opt DMD)
 1. Run `make install` to install the tool
 1. Run `pip uninstall h5py`
 1. Finally, run `CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py` to install `h5py` with parallel support
