@@ -4,7 +4,7 @@ These instructions should result in downloading and installing MKL from Intel, w
 
 The  installation is quite large - make sure you are installing it within the project space (`/bask/projects/v/vjgo8416-climate/users/<your-username>/`), rather than your home directory.
 
-Follow these steps:
+Follow these steps to install and compile:
 
 1. Log in to Baskerville
 1. Navigate to `/bask/projects/v/vjgo8416-climate/users/<your-username>`. If you don't have a folder with your username, create a folder `<your-username>` there.
