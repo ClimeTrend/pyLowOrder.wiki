@@ -36,6 +36,16 @@ And once installed...
 1. Test the installation by running `mpiexec -n 2 python Examples/example_SVD.py`
 
 
+### Installing MapPlotter
+
+[MapPlotter](https://github.com/ArnauMiro/MapPlotter) is used by `pyLOM` to plot spatial modes on a world map. Follow these steps to install it:
+
+1. Navigate to `/bask/projects/v/vjgo8416-climate/users/<your-username>`
+1. Clone our fork of MapPlotter: `git clone git@github.com:ClimeTrend/MapPlotter.git`
+1. Activate the Python virtual environment you created for `pyLowOrder` following the instructions above (also make sure you have run `source load_modules.sh`)
+1. Inside the `MapPlotter` repo, run `make install_dev`
+
+That's it, you can now use `MapPlotter` with `pyLOM`.
 
 
 
